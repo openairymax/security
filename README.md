@@ -46,9 +46,7 @@ security/
 ├── README_zh.md        # Chinese translation
 ├── LICENSE             # AGPL-3.0 + Apache-2.0 dual license
 ├── NOTICE              # Copyright, trademark and third-party notices
-├── .gitignore
-└── .github/
-    └── README.md       # GitHub automation for this leaf repo
+└── .gitignore
 ```
 
 Design documents and reference distribution specifications are maintained in the
@@ -65,8 +63,8 @@ Security changes are governed by management-repository workflows (each ≤ 2 job
 | `nightly.yml` | `nightly-test-suite` (seL4-style formal verification of security-critical paths) + `nightly-revert-or-budget` | Nightly cron |
 | `release.yml` | `build-and-sign` (SBOM scan of `security/`, GPG/cosign signing keys) + `publish-release` | Release tag |
 
-Language-level CI (C, crypto self-tests) is delegated to this leaf repository's
-own `.github/workflows/`.
+Language-level CI (C, crypto self-tests) is now centralized in the management repository under
+`ci/suites/security/` (workflows in `.github/workflows/`).
 
 ## Development Guide
 
