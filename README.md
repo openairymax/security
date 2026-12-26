@@ -68,7 +68,7 @@ Language-level CI (C, crypto self-tests) is now centralized in the management re
 
 ## Development Guide
 
-- **Branch**: `feature/official-hubs-01` (the management repo stays on `main`).
+- **Branch**: `main` (the management repo stays on `main`).
 - **DCO**: every commit must be `Signed-off-by` (`git commit -s`).
 - **Commit prefix**: `security:`.
 - **Code style**: C — tab-8, 80 cols (`.clang-format`); run `make format-check`.
